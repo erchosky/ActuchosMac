@@ -1,5 +1,10 @@
 # ActuchosMac
 
+La idea es no tener que ir aplicación por aplicación mirando si hay una actualización pendiente en el Mac. He montado un centro de actualizaciones que reúne las apps, los paquetes y varias herramientas de desarrollo en una interfaz nativa.
+
+Puedes revisar qué hay pendiente, seleccionar lo que quieres actualizar y comprobar después si realmente se ha actualizado. No quiero que te diga que todo está al día si hay algo que no ha podido comprobar.
+
+
 Centro de actualizaciones para macOS, aplicaciones y herramientas de desarrollo, construido con SwiftUI.
 
 Reúne comprobaciones de diferentes proveedores, permite revisar una selección antes de actualizar y vuelve a consultar la versión instalada al terminar. Cuando una comprobación no está disponible, muestra «no comprobado».
