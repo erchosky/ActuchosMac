@@ -13,6 +13,10 @@ Reúne comprobaciones de diferentes proveedores, permite revisar una selección 
 
 ---
 
+## Por dónde empezaría
+
+Para echarle un ojo, yo empezaría por `--demo=many-updates`. Ahí se ve el recorrido entero de un vistazo: revisar qué saldría en el plan, quitar una actualización de la lista y ver cómo queda el historial de la sesión. Si te interesa cómo trato un proveedor que falla, también dejé `--demo=failures`.
+
 ## Funciones principales
 
 - **Un escaneo de solo lectura** con 17 proveedores en paralelo. Los resultados aparecen según llegan y, al abrir, se muestra al instante el inventario anterior mientras se comprueba de nuevo.
